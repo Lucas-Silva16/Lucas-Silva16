@@ -39,6 +39,38 @@ status:     Studying | Building | Exploring
 
 ---
 
+## `> certifications --list`
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="200">
+<img width="94" height="116" alt="DE Associate - badge" src="https://github.com/user-attachments/assets/b49b2e3f-6b19-415b-ad77-cee860097ca1" />
+<br/>
+<sub><b>DataCamp</b><br/>Data Engineer Associate</sub><br/>
+<sub><a href="https://github.com/Lucas-Silva16/-DataCamp-Data-Engineer-Associate">View repo →</a></sub>
+</td>
+<td align="center" width="200">
+  <img width="1600" height="1600" alt="GitHub Foundations Badge" src="https://github.com/user-attachments/assets/071583b7-37dc-4c17-a377-cb40891893f2" />
+
+  <br/>
+<sub><b>GitHub</b><br/>GitHub Foundations</sub><br/>
+<sub><a href="https://www.datacamp.com/statement-of-accomplishment/track/469133ae607bbc7162ef1c7b6ee7f758754e5789?raw=1">View credential →</a></sub>
+</td>
+<td align="center" width="200">
+<img width="600" height="600" alt="network-technician-career-path" src="https://github.com/user-attachments/assets/58693879-9e99-4d95-89e7-b10358469b38" />
+<br/>
+<sub><b>Cisco Networking Academy</b><br/>Network Technician Career Path</sub><br/>
+<sub><a href="https://www.credly.com/badges/4d02cb98-3369-4ce3-91b3-14160a203f0b/public_url">View credential →</a></sub>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
 ## `> skills --list`
 
 <div align="center">
@@ -132,8 +164,8 @@ status:     Studying | Building | Exploring
 | Project | Description | Stack |
 |---------|-------------|-------|
 | [🖧 NetWorks Project](https://github.com/FGouveia7/Projeto-de-Redes) | Full design and implementation of a distributed enterprise network across two geographic locations (Aveiro and Covilhã) for the Computer Networks and Data Communication course. Phase 1 covers VLSM subnetting with 6 VLANs per site and physical topology in Cisco Packet Tracer. Phase 2 covers complete infrastructure configuration: Router-on-a-Stick inter-VLAN routing, DHCP/DNS/HTTP/NTP servers, 802.1Q trunking, LACP EtherChannel, RIPv2 dynamic routing, NAT Overload (PAT), SSH hardening, and Spanning Tree — with full connectivity validated via ping, traceroute, and NAT translation tables. | `Packet Tracer` |
-| [Small EnterPrise NetworkLab](https://github.com/Lucas-Silva16/enterprise-network-lab) | A complete enterprise network simulation built in Cisco Packet Tracer after completing the Cisco Networking Basics course. The project covers a 3-floor office building with separate VLANs, a centralized Server Room and the owner's home — all interconnected using RIPv2, NAT Overloading and Router-on-a-Stick. Includes VLSM subnetting, DHCP relay, DNS, NTP, Web, Email and FTP server, and secure remote access via SSH from the owner's PC to all network devices. | `Packet Tracer` |
-| [Hospital Network Lab](https://github.com/Lucas-Silva16/HOSPITAL-LAB) | Advanced hospital network simulation developed in Cisco Packet Tracer following the Cisco Network Technician course. Implements a multi-layer architecture (Core/Distribution/Access) featuring high availability with HSRP, LACP, and Rapid PVST+. The infrastructure includes secure dynamic routing via OSPF, a Site-to-Site GRE Tunnel between HQ and a Branch office, and a DMZ isolated by a Cisco ASA 5505 Firewall. Emphasizes robust access security (Port Security, DHCP Snooping) and hands-on troubleshooting of complex L2/L3 encapsulation, stateful firewall inspection, and STP blocking issues. | `Packet Tracer` |
+| [Small EnterPrise NetworkLab](https://github.com/Lucas-Silva16/enterprise-network-lab) | A complete enterprise network simulation built in Cisco Packet Tracer, independently developed after completing the Cisco Networking Basics course to consolidate hands-on skills. The project covers a 3-floor office building with separate VLANs, a centralized Server Room and the owner's home — all interconnected using RIPv2, NAT Overloading and Router-on-a-Stick. Includes VLSM subnetting, DHCP relay, DNS, NTP, Web, Email and FTP server, and secure remote access via SSH from the owner's PC to all network devices. | `Packet Tracer` |
+| [Hospital Network Lab](https://github.com/Lucas-Silva16/HOSPITAL-LAB) | Advanced hospital network simulation developed in Cisco Packet Tracer, independently built after completing the Cisco Network Technician course to consolidate and practice more advanced concepts. Implements a multi-layer architecture (Core/Distribution/Access) featuring high availability with HSRP, LACP, and Rapid PVST+. The infrastructure includes secure dynamic routing via OSPF, a Site-to-Site GRE Tunnel between HQ and a Branch office, and a DMZ isolated by a Cisco ASA 5505 Firewall. Emphasizes robust access security (Port Security, DHCP Snooping) and hands-on troubleshooting of complex L2/L3 encapsulation, stateful firewall inspection, and STP blocking issues. | `Packet Tracer` |
 
 ---
 
