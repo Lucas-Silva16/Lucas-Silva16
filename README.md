@@ -46,37 +46,6 @@ status:     Studying | Building | Exploring
 
 ---
 
-## `> certifications --list`
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="200">
-<img width="94" height="116" alt="DE Associate - badge" src="https://github.com/user-attachments/assets/b49b2e3f-6b19-415b-ad77-cee860097ca1" />
-<br/>
-<sub><b>DataCamp</b><br/>Data Engineer Associate</sub><br/>
-<sub><a href="https://github.com/Lucas-Silva16/-DataCamp-Data-Engineer-Associate">View repo →</a></sub>
-</td>
-<td align="center" width="200">
-  <img width="1600" height="1600" alt="GitHub Foundations Badge" src="https://github.com/user-attachments/assets/071583b7-37dc-4c17-a377-cb40891893f2" />
-
-  <br/>
-<sub><b>GitHub</b><br/>GitHub Foundations</sub><br/>
-<sub><a href="https://www.datacamp.com/statement-of-accomplishment/track/469133ae607bbc7162ef1c7b6ee7f758754e5789?raw=1">View credential →</a></sub>
-</td>
-<td align="center" width="200">
-<img width="600" height="600" alt="network-technician-career-path" src="https://github.com/user-attachments/assets/58693879-9e99-4d95-89e7-b10358469b38" />
-<br/>
-<sub><b>Cisco Networking Academy</b><br/>Network Technician Career Path</sub><br/>
-<sub><a href="https://www.credly.com/badges/4d02cb98-3369-4ce3-91b3-14160a203f0b/public_url">View credential →</a></sub>
-</td>
-</tr>
-</table>
-
-</div>
-
----
 
 ## `> skills --list`
 
