@@ -126,7 +126,6 @@ status:     Studying | Building | Exploring
 > 🔭 Fields I'm exploring and plan to go deeper into
 
 ![Networks](https://img.shields.io/badge/Networks_%26_Architecture-0a0a0a?style=for-the-badge&logo=cisco&logoColor=00D9FF)
-![Data & AI](https://img.shields.io/badge/Cybersecurity-0a0a0a?style=for-the-badge&logo=shieldsdotio&logoColor=9FEF00)
 ![Data & AI](https://img.shields.io/badge/Data_&_AI-0a0a0a?style=for-the-badge&logo=shieldsdotio&logoColor=9FEF00)
 ![Ubiquitous systems and iot](https://img.shields.io/badge/Ubiquitous_Systems_%26_IoT-0a0a0a?style=for-the-badge&logo=arduino&logoColor=00979D)
 
