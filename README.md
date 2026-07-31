@@ -214,6 +214,6 @@ status:     Studying | Building | Exploring
 
 <br/>
 
-<img src="https://i1.sndcdn.com/artworks-w4PvArKB7h6hzLou-qNnn7g-t500x500.jpg" width="120" alt="The Rizzler" style="border-radius: 8px; margin-top: 8px;" />
+<img src="https://i1.sndcdn.com/artworks-w4PvArKB7h6hzLou-qNnn7g-t500x500.jpg" width="120" alt="The Rizzler" style="border-radius: 10px; margin-top: 10x;" />
 
 </div>
