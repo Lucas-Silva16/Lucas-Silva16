@@ -44,47 +44,6 @@ I like working close to the hardware: networks, microcontrollers and digital log
 </tr>
 </table>
 
-## Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### [Hospital Network Lab](https://github.com/Lucas-Silva16/HOSPITAL-LAB)
-Three-layer hospital network with HSRP, OSPF, a GRE tunnel to a branch office and a DMZ behind a Cisco ASA firewall.
-
-<img src="https://img.shields.io/badge/Packet_Tracer-0a3d62?style=flat-square&logo=cisco&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top">
-
-#### [ESP32 Room Monitor](https://github.com/Lucas-Silva16/Esp32-Room-monitor)
-Sensors in my bedroom send readings to a PHP/MySQL backend, shown live on a React dashboard.
-
-<img src="https://img.shields.io/badge/C++-0a3d62?style=flat-square&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/PHP-0a3d62?style=flat-square&logo=php&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-0a3d62?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/React-0a3d62?style=flat-square&logo=react&logoColor=white"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### [8-bit Processor](https://github.com/Lucas-Silva16/Processador-de-8-bits-em-VHDL)
-ALU, registers, instruction decoder, ROM and RAM, running on an Artix-7 FPGA.
-
-<img src="https://img.shields.io/badge/VHDL-0a3d62?style=flat-square"/> <img src="https://img.shields.io/badge/Vivado-0a3d62?style=flat-square&logo=amd&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top">
-
-#### [Chameleon Hunt](https://github.com/Lucas-Silva16/Chameleon-Game)
-Find the words hidden inside a bigger word before time runs out. Multiplayer lobbies and global rankings.
-
-<img src="https://img.shields.io/badge/React-0a3d62?style=flat-square&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-0a3d62?style=flat-square&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-0a3d62?style=flat-square&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/Socket.io-0a3d62?style=flat-square&logo=socketdotio&logoColor=white"/>
-
-</td>
-</tr>
-</table>
-
 ## All projects
 
 <details>
