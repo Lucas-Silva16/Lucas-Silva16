@@ -20,10 +20,6 @@
 
 I like working close to the hardware: networks, microcontrollers and digital logic. Lately I've been connecting that to the web, with IoT projects that collect real data and show it on a dashboard.
 
-**Right now**
-- Building ESP32 projects with the Freenove WROVER kit
-- Going deeper into Cisco networking (OSPF, HSRP, firewalls)
-
 **Interested in** networks & architecture, data & AI, IoT and ubiquitous systems.
 
 </td>
